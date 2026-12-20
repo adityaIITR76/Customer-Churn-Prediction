@@ -2,7 +2,7 @@
 
 Predicting which telecom customers are likely to leave, and what makes them leave. The project explores the IBM Telco Customer Churn dataset, handles missing values and class imbalance, and compares several classifiers.
 
-![Churn distribution](https://raw.githubusercontent.com/adityaIIITR76/Customer-Churn-Prediction/main/01_churn_distribution.png)
+![Churn distribution](https://github.com/adityaIITR76/Customer-Churn-Prediction/blob/main/01_churn_distribution.png)
 
 ## Key findings
 
